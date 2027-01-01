@@ -1,5 +1,7 @@
 # Jones Texture Studio 3
 
+THIS HAS BEEN MADE BY AI. 
+
 Extract the whole folder and run `Jones Texture Studio 3.exe`. Keep
 `_internal` and `vendor` beside the executable. The app runs locally and
 includes the Real-ESRGAN Vulkan backend and model.
